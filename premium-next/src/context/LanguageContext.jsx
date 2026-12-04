@@ -231,6 +231,10 @@ const translations = {
 		pl: 'Polityka prywatności',
 		en: 'Privacy Policy',
 	},
+	'footer-tourist-badge-alt': {
+		pl: 'Tourist Friendly – do 20% zniżki z Tourist Card',
+		en: 'Tourist Friendly – up to 20% off with Tourist Card',
+	},
 	'cookie-banner-title': {
 		pl: 'Pliki cookies i prywatność',
 		en: 'Cookies and privacy',
