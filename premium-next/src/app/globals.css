@@ -258,6 +258,9 @@ a {
   }
   .hero-container {
     min-height: 500px !important;
+    /* Keep the hero text (H1 + definition) clear of the fixed header */
+    padding-top: 110px !important;
+    padding-bottom: 40px !important;
   }
 
   /* Section Titles & Text */

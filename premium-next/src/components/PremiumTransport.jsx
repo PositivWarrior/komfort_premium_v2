@@ -7,9 +7,9 @@ export default function PremiumTransport() {
   const assets = (path) => `/assets/${path}`;
 
   const slides = [
-    assets("Projekt-bez-nazwy-2025-05-17T162203.344.png"),
-    assets("Projekt-bez-nazwy-2025-05-17T162727.238.png"),
-    assets("Projekt-bez-nazwy-2025-05-17T163817.465.png"),
+    assets("Projekt-bez-nazwy-2025-05-17T162203.344.webp"),
+    assets("Projekt-bez-nazwy-2025-05-17T162727.238.webp"),
+    assets("Projekt-bez-nazwy-2025-05-17T163817.465.webp"),
   ];
 
   const [activeSlide, setActiveSlide] = useState(0);

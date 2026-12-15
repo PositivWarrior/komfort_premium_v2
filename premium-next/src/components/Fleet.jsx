@@ -2,16 +2,47 @@
 import { useLanguage } from "../context/LanguageContext";
 
 export default function Fleet() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const assets = (path) => `/assets/${path}`;
 
+  // WebP copies (max 700 px wide) of the original photos – the marquee tile is 350x250.
   const images = [
-    "Projekt-bez-nazwy-2025-05-23T115250.839.png",
-    "Projekt-bez-nazwy-2025-05-23T115302.613.png",
-    "Projekt-bez-nazwy-2025-05-23T115345.024.png",
-    "KIA1zloty-scaled.jpg",
-    "KIApopr.zloty-1-scaled.jpg",
-    "KIA2zloty-scaled.jpg",
+    {
+      src: "Projekt-bez-nazwy-2025-05-23T115250.839.webp",
+      width: 700,
+      height: 700,
+      alt: { pl: "Czarny van klasy premium z otwartymi drzwiami", en: "Black premium van with open doors" },
+    },
+    {
+      src: "Projekt-bez-nazwy-2025-05-23T115302.613.webp",
+      width: 700,
+      height: 700,
+      alt: { pl: "Wnętrze vana ze skórzanymi fotelami", en: "Van interior with leather seats" },
+    },
+    {
+      src: "Projekt-bez-nazwy-2025-05-23T115345.024.webp",
+      width: 700,
+      height: 700,
+      alt: { pl: "Czarna limuzyna Mercedes", en: "Black Mercedes saloon" },
+    },
+    {
+      src: "KIA1zloty-scaled.webp",
+      width: 700,
+      height: 524,
+      alt: { pl: "Tylna kanapa sedana z jasną skórzaną tapicerką", en: "Rear seat of a saloon with light leather upholstery" },
+    },
+    {
+      src: "KIApopr.zloty-1-scaled.webp",
+      width: 700,
+      height: 466,
+      alt: { pl: "Granatowy sedan KIA", en: "Navy KIA saloon" },
+    },
+    {
+      src: "KIA2zloty-scaled.webp",
+      width: 700,
+      height: 525,
+      alt: { pl: "Tylne siedzenia sedana z podłokietnikiem", en: "Saloon rear seats with armrest" },
+    },
   ];
 
   // Duplicate for seamless infinite scroll
@@ -79,9 +110,15 @@ export default function Fleet() {
                 verticalAlign: "top",
               }}
             >
+              {/* The second copy exists only for the seamless loop, so it is hidden from assistive tech. */}
               <img
-                src={assets(img)}
-                alt={`Fleet ${idx}`}
+                src={assets(img.src)}
+                alt={idx < images.length ? img.alt[lang] : ""}
+                aria-hidden={idx < images.length ? undefined : true}
+                width={img.width}
+                height={img.height}
+                loading="lazy"
+                decoding="async"
                 style={{
                   width: "100%",
                   height: "100%",

@@ -8,9 +8,9 @@ export default function Hero() {
 	const assets = (path) => `/assets/${path}`;
 
 	const slides = [
-		assets('Projekt-bez-nazwy-2025-05-17T162727.238.png'),
-		assets('Projekt-bez-nazwy-2025-05-17T162203.344.png'),
-		assets('Projekt-bez-nazwy-2025-05-17T163817.465.png'),
+		assets('Projekt-bez-nazwy-2025-05-17T162727.238.webp'),
+		assets('Projekt-bez-nazwy-2025-05-17T162203.344.webp'),
+		assets('Projekt-bez-nazwy-2025-05-17T163817.465.webp'),
 	];
 
 	const [activeSlide, setActiveSlide] = useState(0);
@@ -73,7 +73,16 @@ export default function Hero() {
 							className="elementor-widget-container"
 							style={{ textAlign: 'center' }}
 						>
-							<h2 className="premium-dual-header-first-header">
+							<h1
+								className="premium-dual-header-first-header"
+								style={{ fontSize: '1.5em', margin: '0.83em 0' }}
+							>
+								<span
+									className="section-label"
+									style={{ display: 'block', color: '#FFFFFF', fontWeight: 400, marginBottom: '15px' }}
+								>
+									{t('hero-kicker')}
+								</span>
 								<span
 									className="premium-dual-header-first-span hero-title-span"
 									style={{
@@ -86,7 +95,7 @@ export default function Hero() {
 								>
 									{t('header1')}
 								</span>
-							</h2>
+							</h1>
 						</div>
 					</div>
 
@@ -113,7 +122,7 @@ export default function Hero() {
 									lineHeight: 1.6,
 								}}
 							>
-								{t('desc1')}
+								{t('hero-definition')} {t('desc1')}
 							</p>
 						</div>
 					</div>

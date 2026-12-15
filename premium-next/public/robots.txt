@@ -1,9 +1,11 @@
+# Komfort Premium – https://komfortpremium.eu
+# Wszystkie roboty (w tym wyszukiwarki AI: OAI-SearchBot, PerplexityBot,
+# Claude-SearchBot) mają dostęp do strony. Pliki /_next/ i /fonts/ są
+# potrzebne do poprawnego renderowania, więc nie są blokowane.
 User-agent: *
 Allow: /
 
-Disallow: /_next/
 Disallow: /api/
-Disallow: /fonts/
 Disallow: /index.html
 Disallow: /index/
 Disallow: /404.html

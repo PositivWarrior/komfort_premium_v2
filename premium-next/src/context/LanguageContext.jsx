@@ -11,6 +11,14 @@ const translations = {
 		pl: 'Komfort, klasa i bezpieczeństwo',
 		en: 'Comfort, class and safety',
 	},
+	'hero-kicker': {
+		pl: 'Przewozy VIP z kierowcą – Poznań',
+		en: 'VIP chauffeur transport – Poznań',
+	},
+	'hero-definition': {
+		pl: 'Komfort Premium to firma przewozowa z Poznania, która autami klasy premium z kierowcą realizuje transfery lotniskowe, przejazdy między miastami w całej Polsce i trasy międzynarodowe dla firm, osób prywatnych, agencji eventowych, hoteli i gości zagranicznych.',
+		en: 'Komfort Premium is a Poznań-based transport company that provides airport transfers, inter-city rides across Poland and international routes in premium class cars with a driver for companies, private clients, event agencies, hotels and foreign guests.',
+	},
 	desc1: {
 		pl: 'Działamy punktualnie, dyskretnie i profesjonalnie. Nasi kierowcy są doświadczeni, ubrani stosownie do sytuacji i potrafią odnaleźć się w każdej formalnej i nieformalnej sytuacji.',
 		en: 'We operate punctually, discreetly, and professionally. Our drivers are experienced, dressed appropriately, and can adapt to any formal or informal situation.',
@@ -147,37 +155,13 @@ const translations = {
 		pl: 'Najczęstsze pytania',
 		en: 'Frequently asked questions',
 	},
-	'Jak-wcześnie-muszę-zarezerwować-przejazd?': {
-		pl: 'Jak wcześnie muszę zarezerwować przejazd?',
-		en: 'How early do I need to book a ride?',
+	'faq-image-alt': {
+		pl: 'Kierowca przy vanie z otwartymi drzwiami na płycie lotniska',
+		en: 'Driver next to a van with open doors at an airport',
 	},
-	'Jak-wcześnie-muszę-zarezerwować-przejazd?-text': {
-		pl: 'Rekomendujemy rezerwację z minimum 24-godzinnym wyprzedzeniem, szczególnie przy trasach międzynarodowych i transferach lotniskowych. Jednak jeśli potrzebujesz przejazdu „na już” – zadzwoń, zrobimy wszystko, by pomóc.',
-		en: "We recommend booking at least 24 hours in advance, especially for international routes and airport transfers. However, if you need a ride 'right now' – call us, we will do our best to help.",
-	},
-	'Czy-obsługujecie-tylko-klientów-z-Łodzi?': {
-		pl: 'Czy obsługujecie tylko klientów z Poznania?',
-		en: 'Do you serve only clients from Poznań?',
-	},
-	'Czy-obsługujecie-tylko-klientów-z-Łodzi?-text': {
-		pl: 'Nasza siedziba znajduje się w Poznaniu, ale obsługujemy klientów z całej Polski i zagranicy. Realizujemy przewozy z każdego miejsca – niezależnie czy jesteś w Warszawie, Berlinie czy mniejszej miejscowości.',
-		en: 'Our headquarters is in Poznań, but we serve clients from all over Poland and abroad. We provide rides from any location – whether you are in Warsaw, Berlin, or a smaller town.',
-	},
-	'Jak-wygląda-rezerwacja?': {
-		pl: 'Jak wygląda rezerwacja?',
-		en: 'How does a reservation work?',
-	},
-	'Jak-wygląda-rezerwacja?-text': {
-		pl: 'To proste – wystarczy kontakt telefoniczny lub e-mail. Ustalamy szczegóły, potwierdzamy trasę i gotowe. Bez zbędnych formalności.',
-		en: "It's simple – just contact us by phone or email. We arrange the details, confirm the route, and that's it. No unnecessary formalities.",
-	},
-	'Czy-mogę-zarezerwować-przejazd-dla-kilku-osób?': {
-		pl: 'Czy mogę zarezerwować przejazd dla kilku osób?',
-		en: 'Can I book a ride for several people?',
-	},
-	'Czy-mogę-zarezerwować-przejazd-dla-kilku-osób?-text': {
-		pl: 'Oczywiście. Dysponujemy komfortowymi busami 9-osobowymi oraz luksusowymi autami osobowymi. Dobierzemy pojazd do liczby pasażerów i charakteru przejazdu.',
-		en: 'Of course. We have comfortable 9-seater vans and luxury passenger cars. We will select a vehicle according to the number of passengers and the nature of the ride.',
+	'contact-image-alt': {
+		pl: 'Pasażer w vanie klasy premium, obok kierowczyni przy otwartych drzwiach',
+		en: 'Passenger in a premium van with the driver standing by the open door',
 	},
 	'Nasza-flota': {
 		pl: 'Nasza flota',

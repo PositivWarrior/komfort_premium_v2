@@ -1,5 +1,7 @@
 import { Inter_Tight } from "next/font/google";
 import "./globals.css";
+import { preload } from "react-dom";
+import { buildJsonLd } from "../lib/structuredData";
 
 const interTight = Inter_Tight({
   variable: "--font-inter-tight",
@@ -12,9 +14,9 @@ const interTight = Inter_Tight({
    ─────────────────────────────────────────────── */
 export const metadata = {
   // ── Core ──────────────────────────────────────
-  title: "Komfort Premium – Przewozy VIP Poznań | VIP Transport Poznań | Luksusowy Transport Osobowy",
+  title: "Przewozy VIP Poznań – transfery lotniskowe | Komfort Premium",
   description:
-    "Komfort Premium – luksusowy transport osobowy Poznań. Wynajem limuzyn z kierowcą, transfery lotniskowe, przewozy VIP, transport biznesowy. Punktualność, dyskrecja i bezpieczeństwo. | Luxury personal transport Poznań. Limousine hire with driver, airport transfers, VIP rides, business transport.",
+    "Komfort Premium – przewozy VIP z kierowcą z Poznania. Transfery na lotniska, przejazdy między miastami i trasy międzynarodowe. Zadzwoń: +48 533 515 202.",
 
   // ── Keywords (bilingual) ─────────────────────
   keywords: [
@@ -79,17 +81,17 @@ export const metadata = {
     type: "website",
     locale: "pl_PL",
     alternateLocale: "en_US",
-    url: "https://komfortpremium.eu",
+    url: "https://komfortpremium.eu/",
     siteName: "Komfort Premium",
-    title: "Komfort Premium – Przewozy VIP Poznań | Luxury VIP Transport",
+    title: "Przewozy VIP Poznań – transfery lotniskowe | Komfort Premium",
     description:
-      "Luksusowy transport osobowy Poznań. Wynajem limuzyn z kierowcą, transfery na lotnisko, transport biznesowy. | Luxury personal transport Poznań. Limousine hire, airport transfers, business transport.",
+      "Przewozy VIP autami klasy premium z kierowcą: transfery lotniskowe, przejazdy między miastami w całej Polsce i trasy międzynarodowe. Siedziba w Poznaniu.",
     images: [
       {
         url: "/assets/Projekt-bez-nazwy-2025-05-17T162727.238-1536x864.png",
         width: 1536,
         height: 864,
-        alt: "Komfort Premium – Luksusowy transport VIP Poznań / Luxury VIP Transport Poznań",
+        alt: "Komfort Premium – przewozy VIP z kierowcą, Poznań",
         type: "image/png",
       },
     ],
@@ -98,9 +100,9 @@ export const metadata = {
   // ── Twitter Card ──────────────────────────────
   twitter: {
     card: "summary_large_image",
-    title: "Komfort Premium – Przewozy VIP Poznań | VIP Transport Poznań",
+    title: "Przewozy VIP Poznań – transfery lotniskowe | Komfort Premium",
     description:
-      "Luksusowy transport osobowy, wynajem limuzyn z kierowcą, transfery lotniskowe. | Luxury personal transport, limousine hire with driver, airport transfers.",
+      "Przewozy VIP autami klasy premium z kierowcą: transfery lotniskowe, przejazdy między miastami w całej Polsce i trasy międzynarodowe. Siedziba w Poznaniu.",
     images: ["/assets/Projekt-bez-nazwy-2025-05-17T162727.238-1536x864.png"],
   },
 
@@ -138,199 +140,19 @@ export const viewport = {
 };
 
 /* ───────────────────────────────────────────────
-   JSON-LD Structured Data (Schema.org)
-   Helps Google understand the business
+   JSON-LD Structured Data (Schema.org) — built in src/lib/structuredData.js
+   dateModified = build date (static export is regenerated on every deploy)
    ─────────────────────────────────────────────── */
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    // ── 1. Local Business ───────────────────────
-    {
-      "@type": "LocalBusiness",
-      "@id": "https://komfortpremium.eu/#business",
-      name: "Komfort Premium",
-      alternateName: "Komfort Premium - Przewozy VIP Poznań",
-      description:
-        "Luksusowy transport osobowy Poznań. Wynajem limuzyn z kierowcą, transfery lotniskowe, przewozy VIP i transport biznesowy. Luxury personal transport in Poznań. Limousine hire with driver, airport transfers, VIP rides and business transport.",
-      url: "https://komfortpremium.eu/",
-      telephone: "+48533515202",
-      email: "rezerwacjepremium@gmail.com",
-      image: "https://komfortpremium.eu/assets/Projekt-bez-nazwy-2025-05-17T162727.238-1536x864.png",
-      logo: "https://komfortpremium.eu/assets/logo-komofrt.png",
-      priceRange: "$$$",
-      currenciesAccepted: "PLN, EUR",
-      paymentAccepted: "Cash, Bank Transfer",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Poznań",
-        addressRegion: "Wielkopolskie",
-        addressCountry: "PL",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 52.4064,
-        longitude: 16.9252,
-      },
-      areaServed: [
-        {
-          "@type": "Country",
-          name: "Poland",
-        },
-        {
-          "@type": "Country",
-          name: "Germany",
-        },
-        {
-          "@type": "Country",
-          name: "Netherlands",
-        },
-        {
-          "@type": "Country",
-          name: "Belgium",
-        },
-        {
-          "@type": "Country",
-          name: "Czech Republic",
-        },
-        {
-          "@type": "Country",
-          name: "Austria",
-        },
-      ],
-      openingHoursSpecification: {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        opens: "08:00",
-        closes: "17:00",
-      },
-      sameAs: [
-        "https://www.facebook.com/profile.php?id=61577157325909",
-        "https://www.instagram.com/komfort_premium._",
-      ],
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "5.0",
-        bestRating: "5",
-        worstRating: "1",
-        ratingCount: "5",
-      },
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Usługi transportowe / Transport Services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Transfer lotniskowy / Airport Transfer",
-              description:
-                "Punktualny transfer na lotnisko i z lotniska autem klasy premium. Punctual airport transfer in a premium class car.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Transport międzymiastowy / Intercity Transfer",
-              description:
-                "Komfortowe przewozy między miastami w całej Polsce. Comfortable intercity transport throughout Poland.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Transport międzynarodowy / International Transport",
-              description:
-                "Przewozy międzynarodowe do Niemiec, Belgii, Holandii, Czech, Austrii. International transport to Germany, Belgium, Netherlands, Czech Republic, Austria.",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Transport biznesowy / Business Transport",
-              description:
-                "Obsługa firm i korporacji, transport gości VIP, obsługa konferencji i eventów. Corporate transport, VIP guest service, conference and event support.",
-            },
-          },
-        ],
-      },
-    },
+const jsonLd = buildJsonLd(new Date().toISOString().slice(0, 10));
+// Escape "<" so the JSON can never close the <script> tag early.
+const jsonLdHtml = JSON.stringify(jsonLd).replace(/</g, "\\u003c");
 
-    // ── 2. Website ──────────────────────────────
-    {
-      "@type": "WebSite",
-      "@id": "https://komfortpremium.eu/#website",
-      url: "https://komfortpremium.eu/",
-      name: "Komfort Premium",
-      description: "Luksusowy transport VIP Poznań | Luxury VIP Transport Poznań",
-      publisher: {
-        "@id": "https://komfortpremium.eu/#business",
-      },
-      inLanguage: ["pl-PL", "en-US"],
-    },
-
-    // ── 3. WebPage ──────────────────────────────
-    {
-      "@type": "WebPage",
-      "@id": "https://komfortpremium.eu/#webpage",
-      url: "https://komfortpremium.eu/",
-      name: "Komfort Premium – Przewozy VIP Poznań | VIP Transport Poznań",
-      isPartOf: {
-        "@id": "https://komfortpremium.eu/#website",
-      },
-      about: {
-        "@id": "https://komfortpremium.eu/#business",
-      },
-      description:
-        "Komfort Premium oferuje luksusowy transport osobowy w Poznaniu i okolicach. Wynajem limuzyn z kierowcą, transfery lotniskowe, przewozy VIP. | Komfort Premium offers luxury personal transport in Poznań. Limousine hire with driver, airport transfers, VIP rides.",
-      inLanguage: ["pl-PL", "en-US"],
-    },
-
-    // ── 4. FAQ Schema ───────────────────────────
-    {
-      "@type": "FAQPage",
-      "@id": "https://komfortpremium.eu/#faq",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Jak wcześnie muszę zarezerwować przejazd? / How early do I need to book a ride?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: `Rekomendujemy rezerwację z minimum 24-godzinnym wyprzedzeniem, szczególnie przy trasach międzynarodowych i transferach lotniskowych. Jeśli potrzebujesz przejazdu na już - zadzwoń, zrobimy wszystko, by pomóc. / We recommend booking at least 24 hours in advance, especially for international routes and airport transfers. If you need a ride right now - call us, we will do our best to help.`,
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Czy obsługujecie tylko klientów z Poznania? / Do you serve only clients from Poznań?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Nasza siedziba znajduje się w Poznaniu, ale obsługujemy klientów z całej Polski i zagranicy. Realizujemy przewozy z każdego miejsca. / Our headquarters is in Poznań, but we serve clients from all over Poland and abroad. We provide rides from any location.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Jak wygląda rezerwacja? / How does a reservation work?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "To proste – wystarczy kontakt telefoniczny lub e-mail. Ustalamy szczegóły, potwierdzamy trasę i gotowe. Bez zbędnych formalności. / It's simple – just contact us by phone or email. We arrange the details, confirm the route, and that's it.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Czy mogę zarezerwować przejazd dla kilku osób? / Can I book a ride for several people?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Oczywiście. Dysponujemy komfortowymi busami 9-osobowymi oraz luksusowymi autami osobowymi. Dobierzemy pojazd do liczby pasażerów. / Of course. We have comfortable 9-seater vans and luxury passenger cars. We will select a vehicle accordingly.",
-          },
-        },
-      ],
-    },
-  ],
-};
+// LCP: the first hero slide is a CSS background, so the browser cannot discover it early.
+const HERO_LCP_IMAGE = "/assets/Projekt-bez-nazwy-2025-05-17T162727.238.webp";
 
 export default function RootLayout({ children }) {
+  preload(HERO_LCP_IMAGE, { as: "image", type: "image/webp", fetchPriority: "high" });
+
   return (
     <html lang="pl-PL">
       <head>
@@ -352,19 +174,10 @@ export default function RootLayout({ children }) {
         {/* Removed manual canonical and hreflang — Next.js handles these via metadata export */}
         {/* Duplicate canonical/hreflang tags confuse Google. The metadata export above is the single source of truth. */}
 
-        {/* FontAwesome CDN */}
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-          crossOrigin="anonymous"
-          referrerPolicy="no-referrer"
-        />
-
         {/* JSON-LD Structured Data */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdHtml }}
         />
       </head>
       <body className={interTight.variable}>

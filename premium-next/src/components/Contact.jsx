@@ -51,8 +51,12 @@ export default function Contact() {
           {/* Left Column - Image */}
           <div className="contact-image-col" style={{ flex: "1 1 50%", minWidth: "300px" }}>
             <img
-              src={assets("Projekt-bez-nazwy-2025-05-17T162727.238-1024x576.png")}
-              alt="Contact"
+              src={assets("Projekt-bez-nazwy-2025-05-17T162727.238-1024x576.webp")}
+              alt={t("contact-image-alt")}
+              width={1024}
+              height={576}
+              loading="lazy"
+              decoding="async"
               style={{ width: "90%", height: "auto", display: "block" }}
             />
           </div>

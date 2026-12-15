@@ -24,6 +24,8 @@ export default function Offer() {
           decoding="async"
           src={assets(image)}
           alt=""
+          width={1024}
+          height={1024}
           style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
         />
       </div>
@@ -71,7 +73,7 @@ export default function Offer() {
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
         <OfferBlock
           reverse={false}
-          image="0E0E0E-1-1024x1024.png"
+          image="0E0E0E-1-1024x1024.webp"
           titlePlain="Transfers-to-and-from-the-airport"
           titleBold="Transfers-to-and-from-the-airport-bold"
           text="Transfers-to-and-from-the-airport-text"
@@ -79,7 +81,7 @@ export default function Offer() {
         />
         <OfferBlock
           reverse={true}
-          image="0E0E0E-2-1024x1024.png"
+          image="0E0E0E-2-1024x1024.webp"
           titlePlain="offer-intercity"
           titleBold="offer-intercity-bold"
           text="offer-intercity-text"
@@ -87,7 +89,7 @@ export default function Offer() {
         />
         <OfferBlock
           reverse={false}
-          image="0E0E0E-3-1024x1024.png"
+          image="0E0E0E-3-1024x1024.webp"
           titlePlain="offer-where"
           titleBold="offer-where-bold"
           text="offer-where-text"
@@ -95,7 +97,7 @@ export default function Offer() {
         />
         <OfferBlock
           reverse={true}
-          image="0E0E0E-4-1024x1024.png"
+          image="0E0E0E-4-1024x1024.webp"
           titlePlain="offer-international"
           titleBold="offer-international-bold"
           text="offer-international-text"

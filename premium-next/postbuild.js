@@ -105,12 +105,16 @@ if (fs.existsSync(notFoundPath)) {
 }
 
 const htaccess = `# ── SEO / routing for static Next.js export on Apache ───────────────
+# Unknown URLs must return a real 404 (noindex page), not the homepage
+# with status 200 — otherwise Google reports soft 404s / duplicates.
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
   # Always serve SEO files as real static files (never SPA HTML fallback)
-  RewriteRule ^(robots\\.txt|sitemap\\.xml|sitemap2\\.xml)$ - [L]
+  RewriteRule ^(robots\\.txt|llms\\.txt|sitemap\\.xml|sitemap2\\.xml)$ - [L]
 
   # Force HTTPS
   RewriteCond %{HTTPS} off
@@ -130,13 +134,12 @@ const htaccess = `# ── SEO / routing for static Next.js export on Apache ─
   RewriteCond %{REQUEST_URI} !(.*)/$
   RewriteRule ^(.*)$ /$1/ [R=301,L]
 
-  # Serve existing files/directories as-is
+  # Serve existing files/directories as-is.
+  # No SPA fallback: this is a single-page static export without client-side
+  # routes, so missing paths fall through to ErrorDocument 404.
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
-
-  # SPA fallback
-  RewriteRule ^ index.html [L]
 </IfModule>
 
 <Files "sitemap.xml">
@@ -149,6 +152,13 @@ const htaccess = `# ── SEO / routing for static Next.js export on Apache ─
 <Files "sitemap2.xml">
   <IfModule mod_headers.c>
     Header set Content-Type "application/xml; charset=UTF-8"
+    Header set Cache-Control "public, max-age=3600"
+  </IfModule>
+</Files>
+
+<Files "llms.txt">
+  <IfModule mod_headers.c>
+    Header set Content-Type "text/plain; charset=UTF-8"
     Header set Cache-Control "public, max-age=3600"
   </IfModule>
 </Files>
@@ -219,9 +229,12 @@ fs.writeFileSync(path.join(outDir, '.htaccess'), htaccess);
 console.log('\n  Created .htaccess (MIME types, gzip, caching)');
 
 // ── 5. Clean up debug files ──────────────────────────────────────────
+// Public text files that must survive the debug-file cleanup.
+const KEEP_TXT_FILES = new Set(['robots.txt', 'llms.txt']);
+
 const cleanTxtFiles = () => {
   fs.readdirSync(outDir).forEach(file => {
-    if (file.endsWith('.txt') && file !== 'robots.txt') {
+    if (file.endsWith('.txt') && !KEEP_TXT_FILES.has(file)) {
       fs.unlinkSync(path.join(outDir, file));
       console.log(`  Deleted debug file: ${file}`);
     }

@@ -2,31 +2,13 @@
 
 import { useState } from "react";
 import { useLanguage } from "../context/LanguageContext";
+import { FAQ_ITEMS } from "../data/faq";
 
 export default function FAQ() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const assets = (path) => `/assets/${path}`;
 
   const [activeIndex, setActiveIndex] = useState(0);
-
-  const faqItems = [
-    {
-      questionKey: "Jak-wcześnie-muszę-zarezerwować-przejazd?",
-      answerKey: "Jak-wcześnie-muszę-zarezerwować-przejazd?-text",
-    },
-    {
-      questionKey: "Czy-obsługujecie-tylko-klientów-z-Łodzi?",
-      answerKey: "Czy-obsługujecie-tylko-klientów-z-Łodzi?-text",
-    },
-    {
-      questionKey: "Jak-wygląda-rezerwacja?",
-      answerKey: "Jak-wygląda-rezerwacja?-text",
-    },
-    {
-      questionKey: "Czy-mogę-zarezerwować-przejazd-dla-kilku-osób?",
-      answerKey: "Czy-mogę-zarezerwować-przejazd-dla-kilku-osób?-text",
-    },
-  ];
 
   const toggleFAQ = (index) => {
     setActiveIndex(activeIndex === index ? -1 : index);
@@ -62,8 +44,12 @@ export default function FAQ() {
           >
             <div style={{ position: "relative", zIndex: 1, overflow: "hidden", height: "100%" }}>
               <img
-                src={assets("0E0E0E-1-1024x1024.png")}
-                alt="Chauffeur"
+                src={assets("0E0E0E-1-1024x1024.webp")}
+                alt={t("faq-image-alt")}
+                width={1024}
+                height={1024}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "100%", height: "100%", objectFit: "cover", minHeight: "400px" }}
               />
             </div>
@@ -92,7 +78,7 @@ export default function FAQ() {
 
             {/* Accordion Items */}
             <div style={{ display: "flex", flexDirection: "column" }}>
-              {faqItems.map((item, index) => {
+              {FAQ_ITEMS.map((item, index) => {
                 const isOpen = activeIndex === index;
                 return (
                   <div
@@ -101,40 +87,48 @@ export default function FAQ() {
                       borderBottom: "1px solid rgba(255,255,255,0.19)",
                     }}
                   >
-                    <button
-                      type="button"
-                      onClick={() => toggleFAQ(index)}
-                      style={{
-                        background: "none",
-                        border: "none",
-                        color: "white",
-                        cursor: "pointer",
-                        fontFamily: "var(--font-primary)",
-                        fontSize: "16px",
-                        fontWeight: 400,
-                        display: "flex",
-                        alignItems: "center",
-                        width: "100%",
-                        textAlign: "left",
-                        padding: "21px 0",
-                        outline: "none",
-                        gap: "15px",
-                      }}
-                    >
-                      <span
+                    <h3 style={{ margin: 0, fontSize: "inherit", fontWeight: "inherit" }}>
+                      <button
+                        type="button"
+                        id={`faq-question-${index}`}
+                        aria-expanded={isOpen}
+                        aria-controls={`faq-answer-${index}`}
+                        onClick={() => toggleFAQ(index)}
                         style={{
-                          color: "rgb(197, 163, 92)",
-                          fontSize: "15px",
-                          flexShrink: 0,
-                          transition: "transform 0.3s ease",
+                          background: "none",
+                          border: "none",
+                          color: "white",
+                          cursor: "pointer",
+                          fontFamily: "var(--font-primary)",
+                          fontSize: "16px",
+                          fontWeight: 400,
+                          display: "flex",
+                          alignItems: "center",
+                          width: "100%",
+                          textAlign: "left",
+                          padding: "21px 0",
+                          outline: "none",
+                          gap: "15px",
                         }}
                       >
-                        {isOpen ? "—" : "+"}
-                      </span>
-                      {t(item.questionKey)}
-                    </button>
+                        <span
+                          style={{
+                            color: "rgb(197, 163, 92)",
+                            fontSize: "15px",
+                            flexShrink: 0,
+                            transition: "transform 0.3s ease",
+                          }}
+                        >
+                          {isOpen ? "—" : "+"}
+                        </span>
+                        {item.question[lang]}
+                      </button>
+                    </h3>
 
                     <div
+                      id={`faq-answer-${index}`}
+                      role="region"
+                      aria-labelledby={`faq-question-${index}`}
                       className="faq-answer-wrap"
                       data-open={isOpen ? "true" : "false"}
                     >
@@ -149,7 +143,7 @@ export default function FAQ() {
                             color: "#FFFFFF",
                           }}
                         >
-                          {t(item.answerKey)}
+                          {item.answer[lang]}
                         </div>
                       </div>
                     </div>

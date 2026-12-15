@@ -83,6 +83,9 @@ export default function About() {
               <figure style={{ marginBottom: "15px" }}>
                 <img
                   decoding="async"
+                  loading="lazy"
+                  width={500}
+                  height={300}
                   src={assets("Projekt-bez-nazwy-2025-05-18T210741.764.png")}
                   alt=""
                   style={{ width: "100%", height: "auto", transition: "transform 0.3s ease" }}
@@ -101,6 +104,9 @@ export default function About() {
               <figure style={{ marginBottom: "15px" }}>
                 <img
                   decoding="async"
+                  loading="lazy"
+                  width={500}
+                  height={300}
                   src={assets("Projekt-bez-nazwy-2025-05-18T205829.712.png")}
                   alt=""
                   style={{ width: "100%", height: "auto", transition: "transform 0.3s ease" }}
@@ -119,6 +125,9 @@ export default function About() {
               <figure style={{ marginBottom: "15px" }}>
                 <img
                   decoding="async"
+                  loading="lazy"
+                  width={500}
+                  height={300}
                   src={assets("Projekt-bez-nazwy-2025-05-18T210651.483.png")}
                   alt=""
                   style={{ width: "100%", height: "auto", transition: "transform 0.3s ease" }}
@@ -137,6 +146,9 @@ export default function About() {
               <figure style={{ marginBottom: "15px" }}>
                 <img
                   decoding="async"
+                  loading="lazy"
+                  width={500}
+                  height={300}
                   src={assets("Projekt-bez-nazwy-2025-05-18T205829.712.png")}
                   alt=""
                   style={{ width: "100%", height: "auto", transition: "transform 0.3s ease" }}

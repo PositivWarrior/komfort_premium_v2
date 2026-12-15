@@ -1,0 +1,27 @@
+# Komfort Premium
+
+> Komfort Premium to firma przewozowa z Poznania, która autami klasy premium z kierowcą realizuje transfery lotniskowe, przejazdy między miastami w całej Polsce i trasy międzynarodowe dla firm, osób prywatnych, agencji eventowych, hoteli i gości zagranicznych.
+
+Strona jest jednostronicowa, w języku polskim (z przełącznikiem na angielski). Najważniejsze fakty:
+
+- Siedziba: Poznań (Polska). Obsługujemy klientów z całej Polski i z zagranicy, z odbiorem z dowolnego miejsca.
+- Usługi: transfery na lotniska i z lotnisk (m.in. Poznań-Ławica, Warszawa Chopina, Berlin Brandenburg, Gdańsk, Wrocław, Katowice), przejazdy między miastami, przewozy międzynarodowe (najczęściej Niemcy, Belgia, Holandia, Czechy, Austria), transport dla firm, konferencji, eventów i wesel.
+- Flota: auta osobowe klasy premium oraz busy 9-osobowe.
+- Komunikacja z pasażerami po polsku i po angielsku.
+- Rezerwacja: telefon lub SMS +48 533 515 202, WhatsApp, e-mail rezerwacjepremium@gmail.com. Zalecamy rezerwację z co najmniej 24-godzinnym wyprzedzeniem.
+- Godziny podane na stronie: poniedziałek–piątek 08:00–17:00.
+- NIP: 8411626366.
+
+## Strona
+
+- [Strona główna](https://komfortpremium.eu/): opis firmy, oferta, flota, opinie klientów i kontakt
+- [Oferta](https://komfortpremium.eu/#oferta): dla kogo jeździmy (firmy, osoby prywatne, agencje eventowe i hotele, goście zagraniczni)
+- [Najczęstsze pytania](https://komfortpremium.eu/#faq): rezerwacja, lotniska, przejazdy za granicę, przejazdy grupowe, język angielski
+- [Flota](https://komfortpremium.eu/#flota): zdjęcia części floty
+- [Kontakt](https://komfortpremium.eu/#kontakt): telefon, WhatsApp, e-mail i formularz
+
+## Optional
+
+- [Mapa strony](https://komfortpremium.eu/sitemap.xml)
+- [Instagram](https://www.instagram.com/komfort_premium._)
+- [Facebook](https://www.facebook.com/profile.php?id=61577157325909)
