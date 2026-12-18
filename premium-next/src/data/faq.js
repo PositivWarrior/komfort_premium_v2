@@ -84,4 +84,34 @@ export const FAQ_ITEMS = [
       en: "Yes. We provide transport with English-language communication and serve clients from many countries. We make sure foreign guests travel comfortably and safely – on airport transfers as well as on national and international routes. You can book a ride in English by phone, via WhatsApp or by email.",
     },
   },
+  {
+    question: {
+      pl: "Czy jeździcie wieczorami i w weekendy?",
+      en: "Do you drive in the evenings and at weekends?",
+    },
+    answer: {
+      pl: "Tak. Przejazdy realizujemy nie tylko w dni robocze, ale także wieczorami i w weekendy. Wcześniejszy lot, późny powrót z konferencji czy sobotnie wesele to dla nas zwykłe zlecenia. Najlepiej zarezerwować przejazd z wyprzedzeniem pod numerem +48 533 515 202, przez WhatsApp lub e-mailem.",
+      en: "Yes. We drive not only on weekdays but also in the evenings and at weekends. An early flight, a late return from a conference or a Saturday wedding are routine jobs for us. It is best to book in advance on +48 533 515 202, via WhatsApp or by email.",
+    },
+  },
+  {
+    question: {
+      pl: "Ile kosztuje przejazd i czy wystawiacie fakturę?",
+      en: "How much does a ride cost and do you issue invoices?",
+    },
+    answer: {
+      pl: "Każdy przejazd wyceniamy indywidualnie, bo cena zależy od trasy, terminu, liczby pasażerów i wybranego auta. Wycenę dostaniesz po podaniu szczegółów telefonicznie, przez WhatsApp lub e-mailem. Do przejazdów wystawiamy faktury, więc z naszych usług wygodnie korzystają firmy i ich goście.",
+      en: "We price every ride individually, because the cost depends on the route, date, number of passengers and the car. Send us the details by phone, WhatsApp or email and you will get a quote. We issue invoices for our rides, which makes our service convenient for companies and their guests.",
+    },
+  },
+  {
+    question: {
+      pl: "Czy macie fotelik dla dziecka i co, jeśli samolot się spóźni?",
+      en: "Do you have a child seat and what if my flight is delayed?",
+    },
+    answer: {
+      pl: "Tak, mamy fotelik dla dziecka. Wystarczy zaznaczyć to przy rezerwacji. Przy transferach z lotniska śledzimy lot na bieżąco, więc kierowca dopasowuje godzinę odbioru do faktycznego przylotu i czeka na Ciebie także wtedy, gdy samolot się spóźni.",
+      en: "Yes, we have a child seat. Just mention it when booking. For airport pick-ups we track your flight in real time, so the driver adjusts the pick-up time to the actual arrival and waits for you even if the flight is delayed.",
+    },
+  },
 ];

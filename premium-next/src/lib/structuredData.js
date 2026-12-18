@@ -88,12 +88,6 @@ function buildBusiness() {
       addressCountry: "PL",
     },
     areaServed: AREA_SERVED,
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "08:00",
-      closes: "17:00",
-    },
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "reservations",

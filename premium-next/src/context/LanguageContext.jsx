@@ -204,8 +204,8 @@ const translations = {
 		en: 'Komfort Premium. offers a comfortable and safe service with premium class cars. We specialize in luxury passenger transport for business clients. Punctuality and quality are our standard.',
 	},
 	'Monday-friday': {
-		pl: 'Poniedziałek – Piątek: 08:00 – 17:00',
-		en: 'Monday – Friday: 08:00 – 17:00',
+		pl: 'Przejazdy 7 dni w tygodniu, także wieczorami',
+		en: 'Rides 7 days a week, evenings included',
 	},
 	Odnosniki: {
 		pl: 'Odnośniki',

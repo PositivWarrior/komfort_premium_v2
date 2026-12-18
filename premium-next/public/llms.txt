@@ -9,14 +9,16 @@ Strona jest jednostronicowa, w języku polskim (z przełącznikiem na angielski)
 - Flota: auta osobowe klasy premium oraz busy 9-osobowe.
 - Komunikacja z pasażerami po polsku i po angielsku.
 - Rezerwacja: telefon lub SMS +48 533 515 202, WhatsApp, e-mail rezerwacjepremium@gmail.com. Zalecamy rezerwację z co najmniej 24-godzinnym wyprzedzeniem.
-- Godziny podane na stronie: poniedziałek–piątek 08:00–17:00.
+- Przejazdy 7 dni w tygodniu, także wieczorami i w weekendy.
+- Cena: każdy przejazd wyceniany indywidualnie. Wystawiamy faktury.
+- Fotelik dla dziecka na życzenie. Przy odbiorach z lotniska śledzimy lot na bieżąco.
 - NIP: 8411626366.
 
 ## Strona
 
 - [Strona główna](https://komfortpremium.eu/): opis firmy, oferta, flota, opinie klientów i kontakt
 - [Oferta](https://komfortpremium.eu/#oferta): dla kogo jeździmy (firmy, osoby prywatne, agencje eventowe i hotele, goście zagraniczni)
-- [Najczęstsze pytania](https://komfortpremium.eu/#faq): rezerwacja, lotniska, przejazdy za granicę, przejazdy grupowe, język angielski
+- [Najczęstsze pytania](https://komfortpremium.eu/#faq): rezerwacja, godziny, ceny i faktury, lotniska, fotelik i opóźnione loty, przejazdy za granicę, przejazdy grupowe, język angielski
 - [Flota](https://komfortpremium.eu/#flota): zdjęcia części floty
 - [Kontakt](https://komfortpremium.eu/#kontakt): telefon, WhatsApp, e-mail i formularz
 
