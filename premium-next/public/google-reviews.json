@@ -1,10 +1,22 @@
 {
-  "fetchedAt": "2026-12-13T20:53:49.165Z",
+  "fetchedAt": "2026-12-19T11:28:59.061Z",
   "placeId": "ChIJG2ww4MCTMkcRvgaBdLz1z9A",
   "placeName": "⭐Komfort Premium. Taxi✨",
   "overallRating": 5,
-  "totalReviews": 68,
+  "totalReviews": 69,
   "reviews": [
+    {
+      "name": "Dirk A.",
+      "time": "w ostatnim tygodniu",
+      "publishTimestamp": 1797596912,
+      "text": "",
+      "reply": "",
+      "initial": "D",
+      "color": "#8e44ad",
+      "rating": 5,
+      "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocIT1qxvdVlLRjKfk7ejRy4K_kU2vcpdahOLndKG3JuefkKTCg=s128-c0x00000000-cc-rp-mo",
+      "source": "google"
+    },
     {
       "name": "Lisa S.",
       "time": "3 tygodnie temu",
@@ -12,7 +24,7 @@
       "text": "The transfer was perfect, Jakub was very reliable, communication was excellent. Highly recommended.",
       "reply": "",
       "initial": "L",
-      "color": "#8e44ad",
+      "color": "#c0392b",
       "rating": 5,
       "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocJF_d9pKHb4CEhCz5JcWXK82ozXuyBEjbfJz5t0SIrpKlMoGg=s128-c0x00000000-cc-rp-mo-ba2",
       "source": "google"
@@ -24,7 +36,7 @@
       "text": "Thank you! We really appreciate working with you. Excellent service!",
       "reply": "",
       "initial": "A",
-      "color": "#c0392b",
+      "color": "#27ae60",
       "rating": 5,
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXS4hMqbJhiQbYYNGmageKenjkQTUTbG_-lz557001WFkr6-kg=s128-c0x00000000-cc-rp-mo",
       "source": "google"
@@ -36,7 +48,7 @@
       "text": "Współpracowaliśmy przy okazji Poznań Game Arena i transportu dla gości VIP, Jakub stanął na głowie żeby spełnić wszystkie oczekiwania naszych partnerów, łącznie z niezapowiedzianym transportem z Poznania do Gdańska. Nie ma tak wysokiej oceny jak wypadałoby wystawić. Takich ludzi ze świecą szukać. Gorąco polecam! Na zdjęciu ja i VIP ;)",
       "reply": "",
       "initial": "Ł",
-      "color": "#27ae60",
+      "color": "#16a085",
       "rating": 5,
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjWVPZkm5cP1pwtBUsupgoZ5OQ9SxO73yRIruIKHRsgkk79qWQ=s128-c0x00000000-cc-rp-mo",
       "source": "google"
@@ -48,21 +60,9 @@
       "text": "Wszystko szybko i sprawnie przebiegło. Transfer na lotnisko, odbył się o 4.00 rano. Komfort podróżowania super!!! Gorąco polecam!!! Nawet mieliśmy eskortę policji 😄",
       "reply": "",
       "initial": "T",
-      "color": "#16a085",
-      "rating": 5,
-      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVGMxnZbmK9gudDenH_MyqJcRlpEoVLFsUbd3kVWmAFfxxC05Wj1Q=s128-c0x00000000-cc-rp-mo",
-      "source": "google"
-    },
-    {
-      "name": "Mags T.",
-      "time": "2 miesiące temu",
-      "publishTimestamp": 1791513811,
-      "text": "Polecam!! Pełen profesjonalizm, punktualność i super kontakt. Bardzo dziękuję ☺️",
-      "reply": "",
-      "initial": "M",
       "color": "#2980b9",
       "rating": 5,
-      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjV46E3cNPapkbr4SxChC8g6X5y3yr4kjYt7RLdv_ATakzdQGmacuw=s128-c0x00000000-cc-rp-mo",
+      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVGMxnZbmK9gudDenH_MyqJcRlpEoVLFsUbd3kVWmAFfxxC05Wj1Q=s128-c0x00000000-cc-rp-mo",
       "source": "google"
     }
   ]
